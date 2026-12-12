@@ -39,7 +39,7 @@ jobs:
           gradle-version: '8.11.1'
 
       - name: Build Debug APK
-        run: gradle assembleDebug
+        run: gradle --no-daemon assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
@@ -47,4 +47,3 @@ jobs:
           name: TANU-AI-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
-          
