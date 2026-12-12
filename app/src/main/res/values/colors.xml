@@ -1,0 +1,10 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_background">#080A12</color>
+    <color name="tanu_primary">#8B7CFF</color>
+    <color name="tanu_background">#080A12</color>
+    <color name="tanu_surface">#151827</color>
+    <color name="tanu_text">#FFFFFF</color>
+    <color name="tanu_text_secondary">#969BB0</color>
+</resources>
