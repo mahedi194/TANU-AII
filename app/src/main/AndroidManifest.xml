@@ -29,6 +29,8 @@
         android:name=".TanuApplication"
         android:allowBackup="false"
         android:label="TANU AI"
+        android:icon="@mipmap/ic_launcher"
+android:roundIcon="@mipmap/ic_launcher"
         android:theme="@style/Theme.TanuAI"
         android:usesCleartextTraffic="false">
 
