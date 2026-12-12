@@ -14,7 +14,6 @@ android {
         applicationId = "com.tanu.ai"
         minSdk = 26
         targetSdk = 35
-
         versionCode = 1
         versionName = "1.0.0"
 
@@ -44,7 +43,6 @@ android {
 }
 
 dependencies {
-
     // Android Core
     implementation("androidx.core:core-ktx:1.16.0")
     implementation("androidx.activity:activity-compose:1.10.1")
@@ -86,9 +84,6 @@ dependencies {
 
     // Kotlin Coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
-
-    // Security
-    implementation("androidx.security:security-crypto:1.1.0")
 
     // Testing
     testImplementation("junit:junit:4.13.2")
